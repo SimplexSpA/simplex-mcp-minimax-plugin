@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "name": "simplex-mcp",
+  "displayName": "Simplex MCP",
+  "version": "1.0.0",
+  "description": "Consulta, analiza y emite documentos tributarios de Simplex desde MiniMax Code con acceso autorizado por el usuario.",
+  "author": "Simplex SpA",
+  "icon": "icon.png",
+  "category": "Business",
+  "exampleQueries": [
+    "Resume las ventas, compras y alertas del mes",
+    "Consulta el estado tributario de los documentos del período",
+    "Analiza la rentabilidad por producto y las cuentas por pagar"
+  ],
+  "apps": ["simplex.app.json"],
+  "mcpServers": [],
+  "skills": ["skills/simplex-mcp/SKILL.md"]
+}
